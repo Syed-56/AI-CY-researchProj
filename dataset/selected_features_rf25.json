@@ -1,0 +1,1 @@
+["src_ip_bytes", "dst_ip_bytes", "src_pkts", "dst_pkts", "duration", "conn_state_SF", "conn_state_S0", "service_http", "conn_state_REJ", "conn_state_S1", "dst_bytes", "dns_rejected_F", "service_-", "dns_rejected_T", "proto_tcp", "conn_state_S3", "proto_udp", "service_dns", "dns_RA_F", "dns_rcode", "dns_RD_F", "dns_qtype", "src_bytes", "service_ftp", "dns_RA_T"]
