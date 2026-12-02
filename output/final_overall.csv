@@ -1,0 +1,2 @@
+accuracy,macro_f1,weighted_f1,MCC,macro_PR_AUC
+0.9742,0.9354,0.9747,0.969,0.9671
