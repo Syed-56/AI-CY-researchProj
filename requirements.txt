@@ -1,10 +1,10 @@
-1. Pandas
-2. Numpy
-3. Matplotlib
-4. Seaborn
-5. Scikit-learn
-6. XGboost
-7. SHAP
-8. Imbalanced-learn
-9. Joblib
-10. Pyarrow
+Pandas
+Numpy
+Matplotlib
+Seaborn
+Scikit-learn
+XGboost
+SHAP
+Imbalanced-learn
+Joblib
+Pyarrow
