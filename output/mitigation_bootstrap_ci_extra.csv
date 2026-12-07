@@ -1,0 +1,4 @@
+comparison,metric,mean_diff,ci_low,ci_high,excludes_zero
+all25 ADASYN -> no_artifacts w+thr,macro,0.00072712475,-0.004132355749607086,0.005880182981491088,False
+all25 ADASYN -> no_artifacts w+thr,ransomware,0.008509807,-0.026853902637958525,0.04540996998548507,False
+all25 ADASYN -> no_artifacts w+thr,mitm,-0.0011686482,-0.026497650146484374,0.024440035223960866,False
