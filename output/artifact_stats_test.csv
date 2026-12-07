@@ -1,0 +1,11 @@
+,share_duration_zero,share_dns_RA_T
+backdoor,0.0,0.0
+ddos,0.003,0.01
+dos,0.003,0.148
+injection,0.001,0.025
+mitm,0.006,0.481
+normal,0.013,0.027
+password,0.0,0.01
+ransomware,1.0,0.0
+scanning,0.002,0.014
+xss,0.005,0.121
